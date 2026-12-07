@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/shahidansari311/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/shahidansari311/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shahidansari311/leetcode/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/shahidansari311/leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/shahidansari311/leetcode/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/shahidansari311/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/shahidansari311/leetcode/tree/master/0057-insert-interval) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/shahidansari311/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/shahidansari311/leetcode/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/shahidansari311/leetcode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/shahidansari311/leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/shahidansari311/leetcode/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/shahidansari311/leetcode/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/shahidansari311/leetcode/tree/master/0217-contains-duplicate) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/shahidansari311/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/shahidansari311/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shahidansari311/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/shahidansari311/leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/shahidansari311/leetcode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/shahidansari311/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shahidansari311/leetcode/tree/master/0242-valid-anagram) |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/shahidansari311/leetcode/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/shahidansari311/leetcode/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/shahidansari311/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/shahidansari311/leetcode/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/shahidansari311/leetcode/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/shahidansari311/leetcode/tree/master/0217-contains-duplicate) |
