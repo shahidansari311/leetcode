@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/shahidansari311/leetcode/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/shahidansari311/leetcode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/shahidansari311/leetcode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/shahidansari311/leetcode/tree/master/0070-climbing-stairs) |
 | [0441-arranging-coins](https://github.com/shahidansari311/leetcode/tree/master/0441-arranging-coins) |
