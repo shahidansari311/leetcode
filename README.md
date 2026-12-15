@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/shahidansari311/leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/shahidansari311/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/shahidansari311/leetcode/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/shahidansari311/leetcode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/shahidansari311/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/shahidansari311/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/shahidansari311/leetcode/tree/master/0078-subsets) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/shahidansari311/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shahidansari311/leetcode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/shahidansari311/leetcode/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/shahidansari311/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/shahidansari311/leetcode/tree/master/0070-climbing-stairs) |
 | [0441-arranging-coins](https://github.com/shahidansari311/leetcode/tree/master/0441-arranging-coins) |
 | [0445-add-two-numbers-ii](https://github.com/shahidansari311/leetcode/tree/master/0445-add-two-numbers-ii) |
